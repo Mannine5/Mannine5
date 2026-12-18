@@ -25,7 +25,7 @@ My main contributions:
 - Gameplay (C++ / GAS): Created the BasicAttributeSet for the characters, and the Dash ability with its effects
 - Environment: Built the ballroom's upper-level railings, chandeliers, and round tables
 
-https://github.com/user-attachments/assets/dbcfa6c3-01c4-424b-bd43-08e90f05a8f4
+https://github.com/user-attachments/assets/00e1de44-1251-401d-bc84-65fee780eae8
 
 ### Nexus
 
