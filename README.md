@@ -18,12 +18,21 @@ Git & Azure DevOps: Version control and collaboration in team projects
 
 ### Capsized
 
-A team-developed Unreal Engine game project inspired by the 2006 film Poseidon, where a tidal wave flips a cruise ship upside down and the player has to escape the sinking vessel. Our project focuses on the ship's ballroom. Our team uses Azure DevOps for version control, code reviews, and collaboration.
+A team-developed Unreal Engine 5 game project inspired by the 2006 film Poseidon. A massive tidal wave capsizes a cruise ship, leaving the player to navigate the upside-down vessel and find a way to escape. Our project focuses on the ship's ballroom.
+
+Our team uses Azure DevOps for version control, code reviews, and collaboration.
 
 My main contributions:
 
-- Gameplay (C++ / GAS): Created the BasicAttributeSet for the characters, and the Dash ability with its effects
-- Environment: Built the ballroom's upper-level railings, chandeliers, and round tables
+- **Gameplay Systems** (C++ / Blueprint): Designed and implemented a modular Data-Driven Inventory system, including item definitions, fragments, stacking, item usage, dropping, and equipment.
+
+- **Interaction System:** Implemented reusable interaction components and interfaces for interacting with objects in the game world.
+
+- **Gameplay Ability System** (GAS): Created the BasicAttributeSet for character Health and Stamina, implemented the Dash ability, and developed HUD elements for displaying character vitals and abilities.
+
+- **AI:** Developed musician NPC behaviours using StateTree, Smart Objects, and Gameplay Behaviors.
+
+- **Environment:** Built the ballroom's upper-level railings, chandeliers, and round tables.
 
 https://github.com/user-attachments/assets/00e1de44-1251-401d-bc84-65fee780eae8
 
