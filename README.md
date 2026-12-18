@@ -32,7 +32,7 @@ My main contributions:
 
 - **AI:** Developed musician NPC behaviours using StateTree, Smart Objects, and Gameplay Behaviors.
 
-- **Environment:** Built the ballroom's upper-level railings, chandeliers, and round tables.
+- **Environment:** Built the ballroom's upper-level railings, doors, chandeliers, and round tables.
 
 https://github.com/user-attachments/assets/00e1de44-1251-401d-bc84-65fee780eae8
 
